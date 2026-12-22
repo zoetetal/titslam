@@ -374,6 +374,8 @@ Nekhebit was the last of the old gods to fall, and she was defeated by her daugh
 * {{% spoiler level="8" %}}**Apito** is the Apothecary{{% /spoiler %}}
 * {{% spoiler level="8" %}}**Nekhebit** is the Primal civilization, or the movement to create the Eulogist{{% /spoiler %}}
 
+{{% spoiler level="8" %}}Now we have the potentially more awful question. Who fits into the Apito slot in the myth now, as it is retelling itself again? Who is the current princess in the dungeon with a shot at winning the Ascendancy and setting the future direction of the crawl? Who might have to "destroy the All-Tree and kill everyone she loves"?{{% /spoiler %}}
+
 ### In-Universe Explanation
 {{% spoiler level="10" %}} Do we really think that dungeon events are directly predicting events outside the dungeon? Is there some level of influence bringing this all together?{{% /spoiler %}}
 
