@@ -244,20 +244,6 @@ and free us all.
 
 {{% spoiler level="2" %}}Scolopendra is the entity or entities(?) behind the attack. I'm going to leave it at that for the moment.{{% /spoiler %}}
 
-### Apito 
-
-{{< quote book="5" chapter="Chapter 50" >}}
-A memorial crystal for the goddess Apito, which is impossible. As far as anyone is aware, the goddess isn’t dead. 
-{{< /quote >}}
-
-{{< quote book="7" chapter="Chapter 38" >}}
-But it turns out he’s not dead. He’s in prison. 
-{{< /quote >}}
-
-
-{{% spoiler level="7" %}}Apito is the most fully fleshed out metaphor for the central system AI, also called the Eulogist. Both are considered alive and dead. Both seem to be under outside control. Apito is the mother of all the gods and the progenitor of the main pantheon.{{% /spoiler %}}
-
-
 
 ## Part 3: As Below, So Above 
 The metaphors are real
@@ -288,8 +274,107 @@ As a result, I am now acting Prime Minister Victory.
 
 
 
-### Apito's condition 
-{{% spoiler level="10" %}}Apito is the metaphor for the Eulogist. Apito may not be Apito, or Apito's been compromised in some way. The Eulogist is basically enslaved or comatose and used to run the giant enhancement zone in the center system. What happens when Apito's memorial crystal is returned to her? Is healing Apito going to inform how the Eulogist is healed? Do Apito and Remex represent different possible fates for the Eulogist?{{% /spoiler %}}
+### Who Is Apito, Really?
+
+{{% spoiler level="8" %}}Who is the Eulogist? Is it Nekhebit, Apito, or Scolopendra, or something else? This is just speculation, and even if we get it "right", Matt leaves the door open:{{% /spoiler %}}
+
+{{< quote book="8" chapter="Chapter 69" >}}
+I suspect the dungeon just picks whichever version suits it best if it ever comes up.
+{{< /quote >}}
+
+{{% spoiler level="8" %}}Possibly this has been obvious to others, but I think I've been wrong about this so far.{{% /spoiler %}}
+
+#### The Family
+
+{{< quote book="8" chapter="Chapter 69" >}}
+No. Nekhebit is a scavenger, but she’s not the Scavenger. Nekhebit had three children. A son, a daughter, and a centipede.
+{{< /quote >}}
+
+{{% spoiler level="8" %}}From the book it sounds like Nekhebit has a daughter, Apito, a son (to be revealed) and a centipede, Scolopendra. I think any of these could be a metaphor for the Eulogist. I used to strongly think Apito was the match, but new evidence in {{< book 8 >}} seems to contradict that.{{% /spoiler %}}
+
+#### Evidence for Scolopendra
+
+{{% spoiler level="8" %}}Since Scolopendra is the source of the Nine Tier attack in the myths, and that is clearly the same thing as the cataclysm that ended the Primals, it might make sense to say that Scolopendra is the Eulogist. Scolopendra is a centipede, a scavenger who lives off of the decomposing remains of other things. The Eulogist was meant as a post-mortal consciousness repository.{{% /spoiler %}}
+
+{{< quote book="8" chapter="Chapter 92" >}}
+We would build an impenetrable structure that would house our collective consciousness.
+{{< /quote >}}
+
+{{< quote book="8" chapter="Chapter 92" >}}
+To end this war, the collective initiated what some would come to know as the nine-tier attack.
+{{< /quote >}}
+
+{{% spoiler level="8" %}}So Scolopendra initiated the Nine Tier attack in the myths, and the book evidence directly associates that with the Eulogist. However, there are a couple outs for this:{{% /spoiler %}}
+
+{{< quote book="8" chapter="Chapter 92" >}}
+Thinking the final attack a success, the collective evolved to its final form. This is what you called the Eulogist.
+{{< /quote >}}
+
+{{% spoiler level="8" %}}So that implies that the being that initiated the Nine Tier attack wasn't quite the Eulogist yet. Also:{{% /spoiler %}}
+
+{{< quote book="8" chapter="Chapter 92" >}}
+It is now asleep, only monitored by a smaller instance of itself. We’ll call this guy the Security Guard.
+{{< /quote >}}
+
+{{% spoiler level="8" %}}So it seems like the Eulogist evolved over time with multiple forms, and perhaps the Security Guard is more clearly what is currently "awake". There are multiple indications in the books that Scolopendra was sleeping and slowly woke up over the course of the series. Is that the Security Guard? Or is the Security Guard one of the other gods?{{% /spoiler %}}
+
+#### Evidence for Apito
+
+{{% spoiler level="8" %}}I had strongly suspected that Apito represented the Eulogist because Apito is in a weird alive/not alive state. I connected this with the Eulogist being described as asleep, or in a coma, or in prison. Apito has a memorial crystal, which is only supposed to appear on a god's death.{{% /spoiler %}}
+
+{{< quote book="5" chapter="Chapter 50" >}}
+A memorial crystal for the goddess Apito, which is impossible. As far as anyone is aware, the goddess isn’t dead. 
+{{< /quote >}}
+
+{{< quote book="7" chapter="Chapter 38" >}}
+She says they’re broken up because he’s, like, dead. But it turns out he’s not dead. He’s in prison.
+{{< /quote >}}
+
+{{% spoiler level="8" %}}However, strong evidence in {{< book 8 >}} indicates Apito is more likely the Apothecary.{{% /spoiler %}}
+
+{{< quote book="8" chapter="Epilogue" >}}
+Will you kill me, much the way Apito did in the legends?
+{{< /quote >}}
+
+{{< quote book="8" chapter="Epilogue" >}}
+but many people believe the Apothecary is the one who stopped it. In the fairy tale, the princess takes control of the all-tree by killing it, accidentally killing everyone she loves in the process.
+{{< /quote >}}
+
+{{% spoiler level="8" %}}Apito's memorial crystal also protects from the Nine Tier attack:{{% /spoiler %}}
+
+{{< quote book="5" chapter="Chapter 17" >}}
+There’s a rumor they have something hidden within that will protect one from Scolopendra’s attacks.
+{{< /quote >}}
+
+{{% spoiler level="8" %}}There's more in the books you can find as well. But this, plus the obvious similarity in the name, makes me think Apito represents the Apothecary. I resisted that interpretation for a long time, because there's already an in-dungeon version of Apito: Krakaren. But clearly Apito in the dungeon has been broken into parts to make new things. Carl calls this out:{{% /spoiler %}}
+
+{{< quote book="8" chapter="Chapter 98" >}}
+I think Krakaren has something to do with Apito. So does Samantha. And he took the memorial crystal because it contains all her memories and spells.
+{{< /quote >}}
+
+{{% spoiler level="8" %}}Now it's clear that Apito, who is split up into several parts, represents the Apothecary, not the Eulogist.{{% /spoiler %}}
+
+#### Evidence for Nekhebit
+
+{{< quote book="8" chapter="Chapter 69" >}}
+Nekhebit, who is now also called the Scavenger Mother of Mothers. In the old times, she was a life and protector deity, though she was depicted as a vulture, a scavenger.
+{{< /quote >}}
+
+{{< quote book="8" chapter="Chapter 69" >}}
+Nekhebit was the last of the old gods to fall, and she was defeated by her daughter, Apito, absorbing the last of the vulture goddess’s worshippers.
+{{< /quote >}}
+
+{{% spoiler level="8" %}}She was the last of the old gods to fall, and her daughter helped kill her off. The Apothecary helps to fight against the move to build the Eulogist, and Apito fights her mother Nekhebit. This makes Nekhebit better fit the role of the Primal civilization as a whole, which is what the Apothecary is fighting against. But you could definitely argue the one place that civilization lives on is inside the Eulogist.{{% /spoiler %}}
+
+#### Where I Land
+
+{{% spoiler level="8" %}}So, I have resisted this comparison, but looking at the evidence, it does seem more likely that:{{% /spoiler %}}
+
+* {{% spoiler level="8" %}}**Scolopendra** is the Eulogist{{% /spoiler %}}
+* {{% spoiler level="8" %}}**Apito** is the Apothecary{{% /spoiler %}}
+* {{% spoiler level="8" %}}**Nekhebit** is the Primal civilization, or the movement to create the Eulogist{{% /spoiler %}}
+
+{{% spoiler level="8" %}}Now we have the potentially more awful question. Who fits into the Apito slot in the myth now, as it is retelling itself again? Who is the current princess in the dungeon with a shot at winning the Ascendancy and setting the future direction of the crawl? Who might have to "destroy the All-Tree and kill everyone she loves"?{{% /spoiler %}}
 
 ### In-Universe Explanation
 {{% spoiler level="10" %}} Do we really think that dungeon events are directly predicting events outside the dungeon? Is there some level of influence bringing this all together?{{% /spoiler %}}
@@ -307,7 +392,7 @@ As a result, I am now acting Prime Minister Victory.
 {{% spoiler level="10" %}} Based on my analysis above, my most confident prediction is that Grimaldi will play a pivotal role during the Floor 12 focused book and what utlimately happens to Grimaldi will mirror the fate of the Dungeon AI. {{% /spoiler %}}
 
 
-{{% spoiler level="10" %}} I am somewhat less confident about how the Apito storyline will play out. I think it will again mirror the underlying story of the Eulogist but it seems so complicated it may not fit well.  {{% /spoiler %}}
+{{% spoiler level="8" %}} I am somewhat less confident about how the Apito storyline will play out. I think it will again mirror the underlying story of the Apothecary but it seems so complicated it may not fit well.  {{% /spoiler %}}
 
 {{% spoiler level="10" %}} The winner of the Ascendancy Battle will have a direct influence on the future of the crawl, and the fate of the current dungeon. The winner is supposed to get a 10 season membership on the crawl council but I predict it will be more definitive than that.{{% /spoiler %}} 
 
