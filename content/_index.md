@@ -352,6 +352,8 @@ There’s a rumor they have something hidden within that will protect one from S
 I think Krakaren has something to do with Apito. So does Samantha. And he took the memorial crystal because it contains all her memories and spells.
 {{< /quote >}}
 
+{{% spoiler level="8" %}}Now it's clear that Apito, who is split up into several parts, represents the Apothecary, not the Eulogist.{{% /spoiler %}}
+
 #### Evidence for Nekhebit
 
 {{< quote book="8" chapter="Chapter 69" >}}
